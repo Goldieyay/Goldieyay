@@ -3,6 +3,12 @@
 ## ︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧
 > *Free cuddles the entire time on Pony Town! I don't mind if you're in front of my pony - just don't cover it completely :3*  
 
+### *!!! DNI !!!*
+* Homophobics, racists, Comshippers, Darkshippers and Proshippers, anyone who disrespects any religions or are overall mean/cruel.  
+* On a more specific note: SukuFushi, SukuYuji, GoFushi, GoYuji- just any minor with Sukuna, Gojo, or any other "less common" adult- also DNI.  
+
+## ︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧  
+
 𓊆🌼𓊇 . I'm a very shy person so I will likely not reach out; I am, however, more than happy to INT! I'm very socially awkward, so bear with me... :,D If I don't reply to you, I am not ignoring you, I just go afk a lot . !
         
 𓊆🐇𓊇 . She / Her . !  
