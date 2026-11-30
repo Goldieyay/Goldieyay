@@ -5,7 +5,7 @@
 
 ### *!!! DNI !!!*
 * Homophobics, racists, Comshippers, Darkshippers and Proshippers, anyone who disrespects any religions or are overall mean/cruel.  
-* On a more specific note: SukuFushi, SukuYuji, GoFushi, GoYuji- just any minor with Sukuna, Gojo, or any other "less common" adult- also DNI.  
+* On a more specific note: SukuFushi, SukuYuji, GoFushi, GoYuji- just any minor with Sukuna, Gojo, or any other "less common" adult- also DNI. That goes for any fandom; not exclusively JJK.  
 
 ## ︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧︶︶⊹︶︶⊹︶︶୨୧  
 
